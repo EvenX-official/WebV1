@@ -3,7 +3,6 @@ import { pageMeta } from "@/lib/seo";
 import { Mail, MessageCircle, Building2, MapPin } from "lucide-react";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
-import { ContactForm } from "./ContactForm";
 
 export const metadata: Metadata = pageMeta(
   "Contact EvenX",
@@ -31,14 +30,13 @@ export default function ContactPage() {
             </h1>
             <p className="mt-5 text-[17px] text-content-muted max-w-[560px]">
               Whether you want a walkthrough, a pilot, or a straight answer on security or pricing,
-              start here.
+              email info@evenx.co.uk.
             </p>
           </div>
         </section>
 
         <section className="pb-24">
-          <div className="mx-auto max-w-[1120px] px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <div className="lg:col-span-4 space-y-4 order-2 lg:order-1">
+          <div className="mx-auto max-w-[1120px] px-5 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="rounded-2xl border border-surface-border bg-white shadow-card p-5">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-content-subtle">
                   <Mail className="h-3.5 w-3.5 text-brand-blue" /> Email
@@ -72,13 +70,6 @@ export default function ContactPage() {
                 <div className="mt-2 text-[14px] text-content-strong">Leeds, United Kingdom</div>
                 <p className="mt-1 text-[13px] text-content-muted">UK-based team, UK-hosted platform.</p>
               </div>
-            </div>
-
-            <div className="lg:col-span-8 order-1 lg:order-2">
-              <div className="rounded-2xl border border-surface-border bg-white shadow-card p-6 md:p-8">
-                <ContactForm />
-              </div>
-            </div>
           </div>
         </section>
       </main>
