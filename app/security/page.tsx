@@ -325,16 +325,16 @@ export default function SecurityPage() {
                     items={[
                       "Email and password authentication with secure hashing",
                       "Google OAuth single sign-on",
-                      "Role-based access control (RBAC) with Admin, Planner, Approver and Viewer roles",
-                      "Automatic session expiry after 45 minutes of inactivity",
+                      "Role-based access control (RBAC) with Admin, BU Manager, Planner, Approver and Viewer roles",
+                      "Automatic sign-out after 30 minutes of inactivity",
                     ]}
                   />
                   <p>
-                    Enterprise SSO (SAML 2.0 / OIDC) is available on the Enterprise plan. Contact{" "}
+                    Enterprise SSO (SAML 2.0 / OIDC) is planned and not available yet. Contact{" "}
                     <a href="mailto:support@evenx.co.uk" className="text-brand-blue-strong hover:underline">
                       support@evenx.co.uk
                     </a>{" "}
-                    to discuss requirements.
+                    to discuss your requirements.
                   </p>
                 </SubSection>
                 <SubSection title="Role-based access control">
