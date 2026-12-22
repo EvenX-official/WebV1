@@ -9,7 +9,9 @@ import {
   Store,
   MessageSquare,
   BarChart3,
+  ArrowUpRight,
 } from "lucide-react";
+import { BLOG_POSTS } from "@/lib/links";
 import { Section } from "./Section";
 import { EASE, useReducedMotion } from "@/lib/motion";
 
@@ -20,6 +22,8 @@ type Module = {
   metric: string;
   metricLabel: string;
   visual: React.ReactNode;
+  /** A blog post that explains this surface in more depth. */
+  read?: { label: string; href: string };
 };
 
 const TimelineViz = () => (
@@ -240,8 +244,8 @@ const AnalyticsViz = () => {
 const MODULES: Module[] = [
   { icon: CalendarClock, title: "Timeline that self-heals", copy: "Push a phase and every downstream task re-flows. No stale plans.", metric: "22", metricLabel: "dependencies resolved", visual: <TimelineViz /> },
   { icon: Wallet, title: "Budget in real time", copy: "POs, quotes and contracts land in the right line. Variance flagged instantly.", metric: "£4.2k", metricLabel: "under plan today", visual: <BudgetViz /> },
-  { icon: CheckSquare, title: "Tasks with an owner", copy: "Eva generates the plan, assigns owners and follows up so nothing goes cold.", metric: "34", metricLabel: "tasks · 7 owners", visual: <TaskViz /> },
-  { icon: Store, title: "Vendors, ranked and replied", copy: "Send an RFP, triage responses, and shortlist without a spreadsheet.", metric: "7", metricLabel: "vendors shortlisted", visual: <VendorViz /> },
+  { icon: CheckSquare, title: "Tasks with an owner", copy: "Eva generates the plan, assigns owners and follows up so nothing goes cold.", read: { label: "Automating tasks while people keep approvals", href: BLOG_POSTS.approvals.href }, metric: "34", metricLabel: "tasks · 7 owners", visual: <TaskViz /> },
+  { icon: Store, title: "Vendors, ranked and replied", copy: "Send an RFP, triage responses, and shortlist without a spreadsheet.", read: { label: "Handling headcount and supplier changes", href: BLOG_POSTS.changes.href }, metric: "7", metricLabel: "vendors shortlisted", visual: <VendorViz /> },
   { icon: MessageSquare, title: "Comms, drafted for you", copy: "Eva drafts every invite, update and follow-up. Your team edits and sends.", metric: "3.4×", metricLabel: "faster than email chains", visual: <CommsViz /> },
   { icon: BarChart3, title: "Reports that stay live", copy: "Portfolio health for every event, refreshed as your team works.", metric: "0", metricLabel: "manual roll-ups", visual: <AnalyticsViz /> },
 ];
@@ -271,6 +275,15 @@ export function Modules() {
               <div className="flex-1 min-w-0">
                 <h3 className="text-[15px] font-semibold text-content-strong leading-snug">{m.title}</h3>
                 <p className="mt-1 text-[13px] text-content-muted leading-snug">{m.copy}</p>
+                {m.read && (
+                  <a
+                    href={m.read.href}
+                    className="mt-2 inline-flex items-center gap-1 text-[12.5px] font-medium text-brand-blue-strong hover:underline underline-offset-2"
+                  >
+                    Guide: {m.read.label}
+                    <ArrowUpRight className="h-3 w-3" aria-hidden />
+                  </a>
+                )}
               </div>
             </div>
             <div className="mt-5 rounded-xl border border-surface-border bg-surface-muted/40 p-4 min-h-[104px] flex items-center">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import {
   ShieldCheck,
@@ -15,11 +16,11 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Button } from "@/components/ui/Button";
 
-export const metadata: Metadata = {
-  title: "Security & Trust. EvenX",
-  description:
-    "How EvenX protects your data and keeps your events running safely. Hosting, encryption, compliance, access control, subprocessors and responsible disclosure.",
-};
+export const metadata: Metadata = pageMeta(
+  "Security & Trust. EvenX",
+  "How EvenX protects your data and keeps your events running safely. Hosting, encryption, compliance, access control, subprocessors and responsible disclosure.",
+  "/security"
+);
 
 const TOC = [
   { id: "commitment",     label: "Our commitment" },

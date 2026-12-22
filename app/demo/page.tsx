@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import {
   Sparkles,
   Clock,
@@ -17,11 +18,11 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { DemoForm } from "./DemoForm";
 
-export const metadata: Metadata = {
-  title: "Book a demo. EvenX",
-  description:
-    "See EvenX plan a real event live. A 20-minute walkthrough with our team, tailored to how you run events today.",
-};
+export const metadata: Metadata = pageMeta(
+  "Book a demo. EvenX",
+  "See EvenX plan a real event live. A 20-minute walkthrough with our team, tailored to how you run events today.",
+  "/demo"
+);
 
 const bullets = [
   "Watch Eva build a full plan from a single brief, in real time.",

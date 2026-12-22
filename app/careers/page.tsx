@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Sparkles, Rocket, Target, HeartHandshake, Users } from "lucide-react";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { CareersForm } from "./CareersForm";
 
-export const metadata: Metadata = {
-  title: "Careers. EvenX",
-  description:
-    "Come build EvenX, the Event Operating System for corporate teams. We're hiring across engineering, product, sales, marketing and operations.",
-};
+export const metadata: Metadata = pageMeta(
+  "Careers. EvenX",
+  "Come build EvenX, the Event Operating System for corporate teams. We're hiring across engineering, product, sales, marketing and operations.",
+  "/careers"
+);
 
 const values = [
   {
