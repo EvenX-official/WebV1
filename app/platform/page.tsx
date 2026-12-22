@@ -5,7 +5,8 @@ import { Modules } from "@/components/site/Modules";
 import { Contrast } from "@/components/site/Contrast";
 import { CTA } from "@/components/site/CTA";
 import { Footer } from "@/components/site/Footer";
-import { JsonLd, FAQ_SCHEMA, pageMeta } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
+import { FeatureLinks } from "@/components/site/FeatureLinks";
 
 export const metadata: Metadata = pageMeta(
   "Platform Features — EvenX Event Operations Platform",
@@ -18,13 +19,13 @@ export default function PlatformPage() {
     <>
       <Nav />
       <main>
+        <FeatureLinks variant="platform" />
         <Contrast />
         <Workspace />
         <Modules />
         <CTA />
       </main>
       <Footer />
-      <JsonLd data={FAQ_SCHEMA} />
     </>
   );
 }

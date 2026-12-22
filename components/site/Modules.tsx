@@ -246,7 +246,7 @@ const MODULES: Module[] = [
   { icon: Wallet, title: "Budget in real time", copy: "POs, quotes and contracts land in the right line. Variance flagged instantly.", metric: "£4.2k", metricLabel: "under plan today", visual: <BudgetViz /> },
   { icon: CheckSquare, title: "Tasks with an owner", copy: "Eva generates the plan, assigns owners and follows up so nothing goes cold.", read: { label: "Automating tasks while people keep approvals", href: BLOG_POSTS.approvals.href }, metric: "34", metricLabel: "tasks · 7 owners", visual: <TaskViz /> },
   { icon: Store, title: "Vendors, ranked and replied", copy: "Send an RFP, triage responses, and shortlist without a spreadsheet.", read: { label: "Handling headcount and supplier changes", href: BLOG_POSTS.changes.href }, metric: "7", metricLabel: "vendors shortlisted", visual: <VendorViz /> },
-  { icon: MessageSquare, title: "Comms, drafted for you", copy: "Eva drafts every invite, update and follow-up. Your team edits and sends.", metric: "3.4×", metricLabel: "faster than email chains", visual: <CommsViz /> },
+  { icon: MessageSquare, title: "Comms, drafted for you", copy: "Eva drafts every invite, update and follow-up. Your team edits and sends.", metric: "0", metricLabel: "messages sent without your OK", visual: <CommsViz /> },
   { icon: BarChart3, title: "Reports that stay live", copy: "Portfolio health for every event, refreshed as your team works.", metric: "0", metricLabel: "manual roll-ups", visual: <AnalyticsViz /> },
 ];
 

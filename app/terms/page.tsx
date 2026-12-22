@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { LegalPage, LegalSection } from "@/components/site/LegalPage";
 
 export const metadata: Metadata = pageMeta(
-  "Terms of Service. EvenX",
+  "Terms of Service — EvenX",
   "The terms governing your use of EvenX. Written in plain English, aligned with UK law.",
   "/terms"
 );

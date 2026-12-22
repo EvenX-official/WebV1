@@ -125,7 +125,9 @@ function Uptime({ reduced }: { reduced: boolean }) {
   return <>{sec === 0 ? "just now" : sec < 60 ? `${sec}s ago` : `${Math.floor(sec / 60)}m ago`}</>;
 }
 
-export function EvaExperience() {
+/** `headingLevel` is "h1" on /eva, where this section is the page's main heading. */
+export function EvaExperience({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" } = {}) {
+  const Heading = headingLevel;
   const reduced = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { amount: 0.35, once: false });
@@ -164,13 +166,13 @@ export function EvaExperience() {
           <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[11px] font-medium text-content-onDark-muted">
             <Sparkles className="h-3 w-3 text-brand-purple" /> Meet Eva
           </div>
-          <h2 className="mt-6 font-display text-[38px] sm:text-[46px] md:text-[56px] leading-[1.05] tracking-tightest font-semibold">
+          <Heading className="mt-6 font-display text-[38px] sm:text-[46px] md:text-[56px] leading-[1.05] tracking-tightest font-semibold">
             Not a chatbot.<br className="hidden sm:inline" /> The{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-brand-purple">
               operator
             </span>{" "}
             behind your event.
-          </h2>
+          </Heading>
           <p className="mt-5 text-[16px] leading-[1.6] text-content-onDark-muted max-w-[620px] mx-auto">
             Eva watches every surface of your event workspace and works ahead of your team,
             reconciling budgets, chasing vendors, flagging risks, drafting communications.

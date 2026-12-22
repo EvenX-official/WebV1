@@ -6,7 +6,7 @@ import { Footer } from "@/components/site/Footer";
 import { CareersForm } from "./CareersForm";
 
 export const metadata: Metadata = pageMeta(
-  "Careers. EvenX",
+  "Careers at EvenX",
   "Come build EvenX, the Event Operating System for corporate teams. We're hiring across engineering, product, sales, marketing and operations.",
   "/careers"
 );

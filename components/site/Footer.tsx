@@ -31,6 +31,7 @@ const cols: { heading: string; links: { l: string; h: string }[] }[] = [
       { l: "Eva", h: "/eva" },
       { l: "Modules", h: "/#modules" },
       { l: "Pricing", h: "/pricing" },
+      { l: "FAQ", h: "/faq" },
     ],
   },
   {

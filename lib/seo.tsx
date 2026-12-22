@@ -27,46 +27,7 @@ export function pageMeta(title: string, description: string, path: string): Meta
   };
 }
 
-// FAQ schema for homepage and platform page. The Cvent/Eventbrite answer is
-// the corrected version from Halm's 4 Aug 11:56 email.
-export const FAQ_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What is EvenX?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "EvenX is an event operations platform built for professional in-house event teams. It brings together vendor coordination, budget tracking, task management, guest management and Eva AI in one place so teams can plan and execute events without spreadsheets or group chats.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is an event operations platform?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "An event operations platform is purpose-built software for the execution layer of event planning — coordinating vendors, tracking budgets, managing tasks and team responsibilities, and keeping everything moving as the event date approaches. Unlike general project management tools, an event operations platform understands how events actually work.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How is EvenX different from tools like Cvent or Eventbrite?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Cvent is built for large enterprise procurement teams with months to implement and budgets to match. Eventbrite solves ticketing and registration. EvenX is built for the professional in-house event team that needs operational rigour — vendor coordination, budget tracking, task management, approval workflows — without the complexity, cost, or lengthy onboarding of enterprise software. It is the difference between a platform built for your scale and one that was retrofitted for it.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is EvenX suitable for small event teams?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. EvenX is designed for in-house event teams of all sizes, from a solo event manager to a team of 25 or more.",
-      },
-    },
-  ],
-};
+// FAQs and their FAQPage data are in lib/faqs.ts, used only where the questions are shown.
 
 export const SOFTWARE_SCHEMA = {
   "@context": "https://schema.org",
@@ -77,7 +38,17 @@ export const SOFTWARE_SCHEMA = {
   description:
     "EvenX is the event operations platform for professional event teams. Coordinate vendors, track budgets, manage tasks and team coordination in one place with Eva AI working ahead of your team.",
   url: SITE,
-  offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" },
+  // No `offers`: the live plans are on /pricing and change under EVE-104/105.
+  // A price here must match the visible live terms, so add one only with them.
+  featureList: [
+    "Task owners, due dates and status",
+    "Supplier shortlists and quote requests",
+    "Budget tracking and approvals",
+    "Guest lists, invitations and public registration",
+    "Run of show and speaker scheduling",
+    "Oversight across several events",
+    "Eva AI planning assistant, with people approving changes",
+  ],
   publisher: {
     "@type": "Organization",
     name: "EvenX Ltd",
@@ -89,9 +60,18 @@ export const SOFTWARE_SCHEMA = {
 export const ORG_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "EvenX Ltd",
+  name: "EvenX",
+  legalName: "EvenX Ltd",
   url: SITE,
   logo: `${SITE}/logo.png`,
+  // Companies House number, as in the footer.
+  identifier: { "@type": "PropertyValue", propertyID: "Companies House", value: "16776145" },
+  sameAs: [
+    "https://www.linkedin.com/company/evenxuk/",
+    "https://www.instagram.com/evenx_official",
+    "https://www.tiktok.com/@evenx_official",
+    "https://blog.evenx.co.uk/",
+  ],
   contactPoint: {
     "@type": "ContactPoint",
     email: "hello@evenx.co.uk",

@@ -3,8 +3,8 @@ import { pageMeta } from "@/lib/seo";
 import { LegalPage, LegalSection } from "@/components/site/LegalPage";
 
 export const metadata: Metadata = pageMeta(
-  "Cookie Policy. EvenX",
-  "The cookies EvenX uses, why we use them, and how you can manage them.",
+  "Cookie Policy — EvenX",
+  "The cookies EvenX uses on evenx.co.uk, why we use them and how you can manage them in your browser or through our cookie banner.",
   "/cookie-policy"
 );
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FeatureLinks } from "@/components/site/FeatureLinks";
 import { Nav } from "@/components/site/Nav";
 import { EvaExperience } from "@/components/site/EvaExperience";
 import { CTA } from "@/components/site/CTA";
@@ -16,7 +17,8 @@ export default function EvaPage() {
     <>
       <Nav />
       <main>
-        <EvaExperience />
+        <EvaExperience headingLevel="h1" />
+        <FeatureLinks variant="eva" />
         <CTA />
       </main>
       <Footer />
