@@ -17,7 +17,7 @@ import { Footer } from "@/components/site/Footer";
 import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = pageMeta(
-  "Security & Trust. EvenX",
+  "Security & Trust — EvenX",
   "How EvenX protects your data and keeps your events running safely. Hosting, encryption, compliance, access control, subprocessors and responsible disclosure.",
   "/security"
 );
@@ -213,9 +213,9 @@ export default function SecurityPage() {
               >
                 <SubSection title="Hosting & region">
                   <p>
-                    EvenX is hosted entirely in the United Kingdom. Our application is deployed on
-                    Vercel (UK/EU region) and our database runs on Supabase, hosted on AWS
-                    eu-west-2 (London). Customer data does not leave the UK/EU without the
+                    EvenX is UK-hosted: customer data is stored in the United Kingdom, in our
+                    Supabase database on AWS eu-west-2 (London). The application is served by
+                    Vercel from its UK/EU region. Customer data does not leave the UK/EU without the
                     controls described in the Subprocessors section below.
                   </p>
                 </SubSection>
@@ -248,8 +248,8 @@ export default function SecurityPage() {
                 </SubSection>
                 <SubSection title="Availability">
                   <p>
-                    EvenX targets 99.9% monthly uptime. Application infrastructure is managed by
-                    Vercel, which provides automatic failover, global CDN and DDoS protection.
+                    EvenX is designed to be available around the clock. Application infrastructure
+                    is managed by Vercel, which provides automatic failover, global CDN and DDoS protection.
                     Database infrastructure is managed by Supabase on AWS, which provides
                     multi-AZ redundancy.
                   </p>

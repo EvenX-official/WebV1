@@ -19,7 +19,7 @@ import { Footer } from "@/components/site/Footer";
 import { DemoForm } from "./DemoForm";
 
 export const metadata: Metadata = pageMeta(
-  "Book a demo. EvenX",
+  "Book a Demo — EvenX Event Operations Platform",
   "See EvenX plan a real event live. A 20-minute walkthrough with our team, tailored to how you run events today.",
   "/demo"
 );
@@ -139,7 +139,7 @@ const PERKS = [
   {
     icon: Rocket,
     title: "White-glove onboarding",
-    body: "We migrate one full event into EvenX with you, live. Templates, integrations and vendor library set up before your team logs in.",
+    body: "We migrate one full event into EvenX with you, live. Templates and vendor library set up before your team logs in.",
   },
   {
     icon: Handshake,

@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { LegalPage, LegalSection } from "@/components/site/LegalPage";
 
 export const metadata: Metadata = pageMeta(
-  "Privacy Policy. EvenX",
+  "Privacy Policy — EvenX",
   "How EvenX collects, uses and protects your personal data, aligned with UK GDPR and the Data Protection Act 2018.",
   "/privacy"
 );
