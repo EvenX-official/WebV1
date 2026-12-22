@@ -7,12 +7,13 @@ import { Menu, X, ArrowRight, ChevronDown, LogIn, Store } from "lucide-react";
 import { Logo } from "./Logo";
 import { Button } from "@/components/ui/Button";
 import { EASE } from "@/lib/motion";
-import { VENDOR_REGISTER_URL, VENDOR_SIGN_IN_URL } from "@/lib/links";
+import { BLOG_URL, VENDOR_REGISTER_URL, VENDOR_SIGN_IN_URL } from "@/lib/links";
 
 const items = [
-  { label: "Platform", href: "/#product" },
-  { label: "Eva", href: "/#eva" },
+  { label: "Platform", href: "/platform" },
+  { label: "Eva", href: "/eva" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Blog", href: BLOG_URL },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

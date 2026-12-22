@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { LegalPage, LegalSection } from "@/components/site/LegalPage";
 
-export const metadata: Metadata = {
-  title: "Cookie Policy. EvenX",
-  description:
-    "The cookies EvenX uses, why we use them, and how you can manage them.",
-};
+export const metadata: Metadata = pageMeta(
+  "Cookie Policy. EvenX",
+  "The cookies EvenX uses, why we use them, and how you can manage them.",
+  "/cookie-policy"
+);
 
 const toc = [
   { id: "what",    label: "What are cookies" },

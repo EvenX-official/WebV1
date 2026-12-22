@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Instagram, Facebook, Linkedin } from "lucide-react";
 import { Logo } from "./Logo";
-import { VENDOR_REGISTER_URL, VENDOR_SIGN_IN_URL } from "@/lib/links";
+import { BLOG_URL, VENDOR_REGISTER_URL, VENDOR_SIGN_IN_URL } from "@/lib/links";
 
 function TikTokIcon({ className = "" }: { className?: string }) {
   return (
@@ -44,6 +44,7 @@ const cols: { heading: string; links: { l: string; h: string }[] }[] = [
     heading: "Company",
     links: [
       { l: "About", h: "/about" },
+      { l: "Blog", h: BLOG_URL },
       { l: "Careers", h: "/careers" },
       { l: "Contact", h: "/contact" },
     ],

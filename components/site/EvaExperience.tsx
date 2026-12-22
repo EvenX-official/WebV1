@@ -11,7 +11,9 @@ import {
   ShieldAlert,
   CheckCircle2,
   TrendingUp,
+  ArrowUpRight,
 } from "lucide-react";
+import { BLOG_POSTS } from "@/lib/links";
 import { EASE, useReducedMotion } from "@/lib/motion";
 
 /* -------------------------------------------------------------------------- */
@@ -174,6 +176,13 @@ export function EvaExperience() {
             reconciling budgets, chasing vendors, flagging risks, drafting communications.
             Your team stays in control. Eva keeps things moving.
           </p>
+          <a
+            href={BLOG_POSTS.brief.href}
+            className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-content-onDark hover:underline underline-offset-2"
+          >
+            Guide: drafting an event plan from a brief, for your team to review
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+          </a>
         </div>
 
         {/* Console */}
