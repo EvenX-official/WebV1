@@ -2,9 +2,9 @@
 // Everything the site loads comes from its own address, so nothing else is allowed.
 // If you add an outside script, font, image or embed, add its exact address here.
 
-// false: the browser reports what it would block but blocks nothing.
-// true: the browser blocks it. Only change this after staging tests and Halm's approval.
-export const CSP_ENFORCED = false;
+// true: the browser blocks anything the policy doesn't allow.
+// false: it only reports it. Use false on a preview first when changing the policy.
+export const CSP_ENFORCED = true;
 
 export const CSP_HEADER = CSP_ENFORCED
   ? "Content-Security-Policy"
