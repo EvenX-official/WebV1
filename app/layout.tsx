@@ -4,6 +4,10 @@ import "./globals.css";
 import { CookieBanner } from "@/components/site/CookieBanner";
 import { JsonLd, ORG_SCHEMA, pageMeta } from "@/lib/seo";
 
+// Each visit needs its own script nonce (see middleware.ts), so pages can't be
+// pre-built and shared between visitors.
+export const dynamic = "force-dynamic";
+
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
